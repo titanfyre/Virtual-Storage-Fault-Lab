@@ -106,11 +106,6 @@ Errors include the failing stage, an English explanation and the Windows error c
 
 ## Build
 
-Demo/evaluation driver source is available; see [driver/README.md](driver/README.md) for
-build instructions and separate evaluation-source terms. Those terms apply to
-Titan-authored driver code. Third-party source licenses and existing application/SDK
-licenses remain applicable. Full/commercial implementation and private signing or
-activation material are excluded.
 
 Install Visual Studio 2022 Desktop C++ tools, CMake and a Windows SDK:
 
@@ -121,7 +116,7 @@ Install Visual Studio 2022 Desktop C++ tools, CMake and a Windows SDK:
 .\Build.ps1 -DriverPackageDirectory C:\Signed\TitanStorageFaultLab
 ```
 
-Outputs are in `obj/Build/bin/Release`. The normal build and offline tests do not install a driver, create a disk or change Windows storage policy. Evaluation driver source is documented in [driver/README.md](driver/README.md); no WDK is required to build this public application.
+Outputs are in `obj/Build/bin/Release`. The normal build and offline tests do not install a driver, create a disk or change Windows storage policy. The evaluation driver is supplied as a prebuilt binary. No WDK is required to build this public application.
 
 ```text
 App/        Native UI and console
